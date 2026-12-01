@@ -3,7 +3,8 @@
 [![CI](../../actions/workflows/ci.yml/badge.svg)](../../actions/workflows/ci.yml)
 
 My CV, treated like any other piece of software: one source file, a build, a test suite and a pipeline.
-Every push is built and tested; `main` is published to GitHub Pages, and tagged versions become releases.
+Every push is built and tested; `main` is published to GitHub Pages, and tagged versions (`v*`) become
+releases with the public PDF attached. A release appears once its tests pass, a few minutes after the push.
 
 ```
 cv.yaml ──► build.py ──► PDF + web page
