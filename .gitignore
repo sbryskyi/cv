@@ -1,0 +1,11 @@
+# private: phone number lives here
+.env
+# build outputs
+dist/
+site/
+tests/output/
+# python
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/

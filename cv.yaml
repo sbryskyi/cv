@@ -1,0 +1,175 @@
+# Single source of truth for the CV. build.py renders it to PDF and HTML.
+# The phone number is deliberately NOT stored here: it is injected at build time
+# from the CV_PHONE environment variable (local .env only, never committed).
+
+header:
+  name: Sergii Bryskyi
+  title: Senior Software Developer in Test · Quality Engineering & Test Automation
+  email: s.bryskyi@gmail.com
+  linkedin: https://www.linkedin.com/in/sbryskyi
+  location: Stockholm, Sweden
+  # Set to your GitHub repo URL once it exists, e.g. https://github.com/<user>/cv
+  source: https://github.com/sbryskyi/cv
+
+profile: >-
+  Quality-focused engineer with 13+ years in test automation and technical testing of complex systems,
+  from embedded and desktop products to cloud services and database-backed platforms. I design test
+  strategies and frameworks using whatever language and tooling fits the problem, build quality into
+  CI/CD rather than adding it at the end, and enjoy the analytical side of the work: validating business
+  rules, data migrations and integrations end to end. Recently, much of my work has gone into AI-assisted
+  and agentic engineering. I use coding agents with specification-driven development, context
+  engineering, custom quality skills and automated failure analysis, while making sure the results stay
+  reviewed, traceable and reproducible. I work hands-on in the code as part of the development team,
+  alongside product, requirements and architecture. I currently deliver as a consultant through my own
+  company.
+
+skills:
+  - label: Test engineering
+    text: >-
+      Test strategy, framework design, system / integration / end-to-end and regression testing, API and
+      integration testing, BDD, risk-based testing, requirements and design reviews
+  - label: Data & SQL
+    text: >-
+      SQL (MSSQL, PostgreSQL), ETL and data-migration testing, data quality and integrity checks,
+      backward-compatibility validation
+  - label: AI-assisted engineering
+    text: >-
+      Claude Code, Codex and Pi as agent harnesses; specification-driven development; context engineering
+      (project instruction files, scoped skills, sub-agents, specs as lasting context); custom agent skills
+      for code quality; agentic test-failure analysis
+  - label: Cloud & CI/CD
+    text: >-
+      GCP (Compute Engine, Cloud Functions, Pub/Sub), Azure, Jenkins, TeamCity, Docker, Ansible, Git,
+      GitHub, Gerrit, Linux
+  - label: Languages
+    text: Python (primary), Java, C#, C/C++, Go, JavaScript, Groovy, SQL, Shell
+  - label: Frameworks & tools
+    text: >-
+      pytest, unittest, Robot Framework, behave / Cucumber, TestNG, gtest, Selenium, hamcrest, Postman,
+      Jira, TestRail
+
+experience:
+  - title: Software Developer in Test (Consultant)
+    company: RCO Security
+    location: Stockholm
+    start: 2021-09
+    end: present
+    bullets:
+      - >-
+        Defined, and now drive, the test automation strategy for an access-control and security
+        management platform, covering system, integration and end-to-end levels.
+      - >-
+        Built a system and integration test framework that validates rule-based product logic: access
+        rules, time schedules, permissions, and alarm and event handling.
+      - >-
+        Designed ETL and data-migration tests on MSSQL that verify data transformations, integrity and
+        backward compatibility between product versions.
+      - >-
+        Adopted specification-driven development with coding agents (Claude Code, Codex, Pi), using
+        context engineering and custom skills. My delivered tasks per week, covering both framework work
+        and new feature tests, rose from about 2 to 5–6. AI-generated tests and analyses go through the
+        same review and version control as hand-written code.
+      - >-
+        Introduced agentic analysis of test results. About 85% of failures are now classified correctly
+        (product defect, test defect, environment or flaky) before an engineer looks at them.
+      - Added agent-driven code-quality checks at pre-commit, which halved the number of code-review comments.
+      - >-
+        Set up the CI/CD process and integrated automated tests into the build. Made build and test
+        environments reproducible with Ansible and Docker.
+
+  - title: Continuous Integration / DevOps Engineer (Consultant)
+    company: Embark Studios
+    location: Stockholm
+    start: 2020-03
+    end: 2021-07
+    bullets:
+      - "Set up the CI/CD development process: pipelines, version control and code review."
+      - Automated scalable cloud build infrastructure on GCP and vSphere.
+      - >-
+        Developed and maintained back-end services, databases, cloud functions and a Perforce instance,
+        including event-driven messaging with GCP Pub/Sub.
+      - Cut build times to 20% of what they were by integrating distributed compile caching (FastBuild).
+      - Developed a unit and integration test framework, and integrated crash reporting (Unreal Engine + Sentry).
+
+  - title: Test Automation Engineer
+    company: Tobii
+    location: Stockholm
+    start: 2016-08
+    end: 2020-01
+    bullets:
+      - >-
+        Led the test automation strategy as part of continuous integration. Designed and built the
+        system-level test framework and infrastructure.
+      - Made the product easier to test by writing Python C extensions for the product API and libraries.
+      - Reviewed requirement specifications, architecture and design documents from a testing point of view.
+      - Integrated the test framework with test-management systems (REST API, XML-RPC) and PostgreSQL.
+      - Developed CI pipelines on Azure, and introduced static analysis to check code conventions and standards.
+      - Designed auxiliary test hardware (Raspberry Pi, I²C, XYZ stepper table) for automated device testing.
+      - Ran training sessions to build up the team's skills, and interviewed candidates.
+
+  - title: Lead QA Engineer
+    company: HERE Technologies (via Intellias)
+    location: Lviv, Ukraine
+    start: 2015-06
+    end: 2016-07
+    bullets:
+      - >-
+        Led quality assurance for the automotive navigation product, and planned and reviewed the team's
+        testing work.
+      - Designed and implemented a complete behaviour-driven testing solution and its CI environment.
+      - Analysed and verified product requirements, designed test scenarios and analysed the results.
+      - Mentored junior engineers and interviewed candidates.
+
+  - title: Automation QA Engineer
+    company: Wind River (via Ostware Services)
+    location: Lviv, Ukraine
+    start: 2013-06
+    end: 2015-06
+    bullets:
+      - >-
+        Developed and maintained a domain-specific test tool and automation framework for embedded
+        networking software, including its unit tests.
+      - >-
+        Wrote and reviewed test plans, strategies and test cases, and took part in code, design and
+        specification reviews.
+      - >-
+        Planned and ran tests for the system core, web UI and CLI. Analysed regression results and handled
+        defects together with a distributed team.
+
+  - title: QA Engineer
+    company: ELEKS Software (Autodesk)
+    location: Lviv, Ukraine
+    start: 2012-11
+    end: 2013-06
+    bullets:
+      - >-
+        Functional, localisation and UI testing of multi-OS CAD software, plus build analysis, bug
+        reporting and test documentation.
+
+sections:
+  - title: Certifications & standards
+    items:
+      - label: ISTQB Foundation
+        text: Swedish Software Testing Board, credential ID SSTBFCE-889002
+      - label: Standards
+        text: Verification and validation processes under ISO 9001 and ISO 26262
+  - title: Education
+    items:
+      - label: MSc, 2010
+        text: Industrial Automation Engineering, Lviv Polytechnic National University (grade 92/100)
+  - title: Personal projects
+    items:
+      - label: Home automation
+        text: Building a home automation system, including a custom remote control for the heat pump.
+      - label: Robot lawn mower
+        text: >-
+          Un-vendored it: rooted the device, removed its cloud dependencies, patched the app and
+          self-hosted the back end.
+  - title: Languages & interests
+    items:
+      - label: Languages
+        text: >-
+          Ukrainian (native), English (professional working), Swedish (limited working), Polish (limited
+          working)
+      - label: Interests
+        text: Private pilot (PPL)

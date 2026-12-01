@@ -1,0 +1,21 @@
+# Run `uvx pre-commit install` once. Hooks use the project's uv environment,
+# so tool versions match uv.lock and CI exactly.
+repos:
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v5.0.0
+    hooks:
+      - id: check-yaml
+      - id: end-of-file-fixer
+      - id: trailing-whitespace
+  - repo: local
+    hooks:
+      - id: ruff
+        name: ruff
+        entry: uv run ruff check
+        language: system
+        types: [python]
+      - id: pytest-offline
+        name: pytest (offline, includes spelling)
+        entry: uv run pytest -m "not network" -q
+        language: system
+        pass_filenames: false
