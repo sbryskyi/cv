@@ -106,8 +106,10 @@ def test_pdf_has_clickable_links(public_pdf, cv):
 @pytest.mark.parametrize("url", links(build.load_cv()))
 def test_links_resolve(url):
     r = requests.get(url, timeout=15, allow_redirects=True, headers={"User-Agent": "cv-link-check"})
-    # LinkedIn answers bots with 999 but the profile exists; anything else must be < 400.
-    assert r.status_code < 400 or (r.status_code == 999 and "linkedin.com" in url), f"{url}: HTTP {r.status_code}"
+    # LinkedIn blocks automated clients (999, or 403/429 from data-centre IPs such as CI runners), so for it
+    # we can only verify that the server answered; a missing profile would still be a 404.
+    bot_blocked = "linkedin.com" in url and r.status_code in (403, 429, 999)
+    assert r.status_code < 400 or bot_blocked, f"{url}: HTTP {r.status_code}"
 
 
 # ------------------------------------------------------------------ visual regression
